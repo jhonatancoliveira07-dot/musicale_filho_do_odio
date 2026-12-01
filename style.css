@@ -1,0 +1,32 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.cabeça {
+    text-align: center;
+}
+
+.caixa{
+    text-align: center;
+    color: rgb(202, 195, 195);
+}
+
+.link {
+    color: rgb(202, 195, 195);
+}
+
+.link:hover {
+    color: red;
+}
+
+body {
+    background-image: linear-gradient(rgb(230, 27, 27),rgb(24, 23, 23),rgb(236, 16, 16));
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+
