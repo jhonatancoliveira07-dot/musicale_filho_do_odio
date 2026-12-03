@@ -41,9 +41,19 @@
 }
 
 body {
+      display: flex;
+    flex-direction: column;
     background-image: linear-gradient(rgb(230, 27, 27),rgb(24, 23, 23),rgb(236, 16, 16));
     background-repeat: no-repeat;
     background-attachment: fixed;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  background-color: #5e1212;
 }
 
 .carta {
