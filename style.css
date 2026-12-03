@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
 
 * {
   margin: 0;
@@ -11,11 +13,14 @@
 
 .cabeça {
     text-align: center;
-    
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .cabeça a{
   color: rgb(7, 7, 7);
+  
 }
 
 .cabeça a:hover {
@@ -48,7 +53,9 @@ body {
   border-radius: 6px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   background-color: #a70a0a;
-  font-family: sans-serif;
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
   text-align: center;
 }
@@ -91,8 +98,11 @@ body {
     width: 250px;
     border: 7px solid #000000;
     display: flex;
-  justify-content: center; 
-  align-items: center;     
+  justify-content: center;
+  align-items: center;
+    font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
   
 }
 
@@ -101,6 +111,9 @@ table {
   width: 80%;
   margin: 0 auto;
   border-collapse: collapse;
+    font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
 
 }
 
@@ -110,17 +123,71 @@ th, td {
   text-align: center;
   background-color: rgb(106, 28, 28);
 color: aliceblue;
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 caption {
-  color: aliceblue
+  color: aliceblue;
+    font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .titulo {
   text-align: center;
+    font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
 }
 
 ol {
 padding: 5%;
 }
 
+label {
+  color:rgb(202, 195, 195);
+      font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.titulo_contato{
+  text-align: center;
+      font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.nome{
+  padding: 15px;
+  height: 5px;
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.email{
+  padding: 15px;
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.contato{
+  height: 50px;
+  width: 20%;
+  font-family: "New Rocker", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.botao{
+  width: 10%;
+  height: 10%;
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
